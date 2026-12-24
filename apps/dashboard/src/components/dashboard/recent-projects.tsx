@@ -32,9 +32,7 @@ export function RecentProjects() {
       </CardHeader>
       <CardContent>
         {error && <p className="text-sm text-muted-foreground">Could not reach the API.</p>}
-        {!error && projects === null && (
-          <p className="text-sm text-muted-foreground">Loading…</p>
-        )}
+        {!error && projects === null && <p className="text-sm text-muted-foreground">Loading…</p>}
         {projects !== null && projects.length === 0 && (
           <p className="text-sm text-muted-foreground">
             No projects yet.{" "}

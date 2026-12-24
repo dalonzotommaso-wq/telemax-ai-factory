@@ -69,8 +69,8 @@ export default function SystemPage() {
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">System</h1>
         <p className="text-sm text-muted-foreground">
-          Live control plane. Every value below is read from the repository and git at request
-          time — no static data.
+          Live control plane. Every value below is read from the repository and git at request time
+          — no static data.
         </p>
       </div>
 
@@ -255,7 +255,9 @@ export default function SystemPage() {
             <CardDescription>Knowledge engine and packs</CardDescription>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-2">
-            {data.knowledgePacks.length === 0 && <span className="text-muted-foreground">None</span>}
+            {data.knowledgePacks.length === 0 && (
+              <span className="text-muted-foreground">None</span>
+            )}
             {data.knowledgePacks.map((k) => (
               <Badge key={k.name} variant="muted">
                 {k.name}

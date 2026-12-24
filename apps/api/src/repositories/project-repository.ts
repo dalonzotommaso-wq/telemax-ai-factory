@@ -1,6 +1,11 @@
 import { randomUUID } from "node:crypto";
 import type { Db } from "../db.js";
-import { slugify, type CreateProjectInput, type Project, type UpdateProjectInput } from "../domain.js";
+import {
+  slugify,
+  type CreateProjectInput,
+  type Project,
+  type UpdateProjectInput,
+} from "../domain.js";
 
 export type SortField = "name" | "createdAt" | "updatedAt" | "status" | "type";
 export type SortOrder = "asc" | "desc";

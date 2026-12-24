@@ -4,14 +4,14 @@ _Snapshot aggiornato al TASK-017 (release v0.2.0) — 2026-08-04._
 
 ## Sintesi
 
-| Voce | Valore |
-|---|---|
-| Package (workspace di libreria `@telemax/*`) | 9 (+1 root privato `@telemax/ai-factory`) |
-| App eseguibili (`apps/*`) | 3 |
-| Test | 296 casi |
-| Endpoint API REST | 18 (+ Swagger UI su `/docs`) |
-| Stato build | Verde su Linux: `pnpm lint` 19/19, `pnpm test` 19/19 (296), `pnpm build` 12/12 |
-| Stato git | Storia consolidata in commit logici su `main`, tag `v0.2.0` |
+| Voce                                         | Valore                                                                         |
+| -------------------------------------------- | ------------------------------------------------------------------------------ |
+| Package (workspace di libreria `@telemax/*`) | 9 (+1 root privato `@telemax/ai-factory`)                                      |
+| App eseguibili (`apps/*`)                    | 3                                                                              |
+| Test                                         | 296 casi                                                                       |
+| Endpoint API REST                            | 18 (+ Swagger UI su `/docs`)                                                   |
+| Stato build                                  | Verde su Linux: `pnpm lint` 19/19, `pnpm test` 19/19 (296), `pnpm build` 12/12 |
+| Stato git                                    | Storia consolidata in commit logici su `main`, tag `v0.2.0`                    |
 
 ## Package (9)
 
@@ -29,27 +29,27 @@ Tutti a versione `0.1.0`. Grafo delle dipendenze aciclico (layering lineare dal 
 
 ## Endpoint API (18 + docs)
 
-| Metodo | Path |
-|---|---|
-| GET | `/health` |
-| GET | `/version` |
-| GET | `/stats` |
-| GET | `/system/status` |
-| GET | `/system/packages` |
-| GET | `/system/apps` |
-| GET | `/system/git` |
-| GET | `/projects` |
-| POST | `/projects` |
-| GET | `/projects/:id` |
-| PUT | `/projects/:id` |
-| DELETE | `/projects/:id` |
-| POST | `/projects/:id/archive` |
-| POST | `/projects/:id/duplicate` |
-| POST | `/projects/:id/generate` |
-| GET | `/projects/:id/generation` |
-| GET | `/projects/:id/logs` |
-| GET | `/projects/:id/download/theme` |
-| GET | `/docs` (Swagger UI / OpenAPI) |
+| Metodo | Path                           |
+| ------ | ------------------------------ |
+| GET    | `/health`                      |
+| GET    | `/version`                     |
+| GET    | `/stats`                       |
+| GET    | `/system/status`               |
+| GET    | `/system/packages`             |
+| GET    | `/system/apps`                 |
+| GET    | `/system/git`                  |
+| GET    | `/projects`                    |
+| POST   | `/projects`                    |
+| GET    | `/projects/:id`                |
+| PUT    | `/projects/:id`                |
+| DELETE | `/projects/:id`                |
+| POST   | `/projects/:id/archive`        |
+| POST   | `/projects/:id/duplicate`      |
+| POST   | `/projects/:id/generate`       |
+| GET    | `/projects/:id/generation`     |
+| GET    | `/projects/:id/logs`           |
+| GET    | `/projects/:id/download/theme` |
+| GET    | `/docs` (Swagger UI / OpenAPI) |
 
 ### Project Manager Engine
 
@@ -89,18 +89,18 @@ completa (`pnpm install` con rete) oppure lasciata alla CI.
 
 ## Roadmap completata
 
-| Milestone / Sprint | Contenuto | Stato |
-|---|---|---|
-| SPEC-001 — Foundation | Monorepo, `@telemax/core`, `@telemax/config`, `@telemax/generator-kit` | Completato |
-| SPEC-002 — Knowledge Engine | `@telemax/knowledge` (infrastruttura) | Completato |
-| SPEC-003 — Prompt Engine | `@telemax/prompt-engine` (infrastruttura) | Completato |
-| SPEC-004 — AI Orchestrator | `@telemax/ai` (infrastruttura, solo StubProvider) | Completato |
-| SPEC-005 — Workflow Engine | `@telemax/workflow` (infrastruttura) | Completato |
-| SPEC-006 — Generator Engine | `@telemax/generator-engine` (generico) | Completato |
-| SPEC-007 — WordPress News Generator | `@telemax/generator-wordpress` + CLI + FS writer | Completato |
-| Release 0.2 — Quality Review + Field Validation | Review 6 dimensioni; 5 progetti validati | Completato |
-| SPRINT-011 — Platform apps | dashboard + api + worker | Completato |
-| SPRINT-012 — Project Management Engine v1 | CRUD Projects + persistenza SQLite | Completato |
+| Milestone / Sprint                              | Contenuto                                                              | Stato      |
+| ----------------------------------------------- | ---------------------------------------------------------------------- | ---------- |
+| SPEC-001 — Foundation                           | Monorepo, `@telemax/core`, `@telemax/config`, `@telemax/generator-kit` | Completato |
+| SPEC-002 — Knowledge Engine                     | `@telemax/knowledge` (infrastruttura)                                  | Completato |
+| SPEC-003 — Prompt Engine                        | `@telemax/prompt-engine` (infrastruttura)                              | Completato |
+| SPEC-004 — AI Orchestrator                      | `@telemax/ai` (infrastruttura, solo StubProvider)                      | Completato |
+| SPEC-005 — Workflow Engine                      | `@telemax/workflow` (infrastruttura)                                   | Completato |
+| SPEC-006 — Generator Engine                     | `@telemax/generator-engine` (generico)                                 | Completato |
+| SPEC-007 — WordPress News Generator             | `@telemax/generator-wordpress` + CLI + FS writer                       | Completato |
+| Release 0.2 — Quality Review + Field Validation | Review 6 dimensioni; 5 progetti validati                               | Completato |
+| SPRINT-011 — Platform apps                      | dashboard + api + worker                                               | Completato |
+| SPRINT-012 — Project Management Engine v1       | CRUD Projects + persistenza SQLite                                     | Completato |
 
 ### Non completato / debito noto (riferimento TASK-REVIEW-001)
 

@@ -38,7 +38,10 @@ export async function systemRoutes(app: FastifyInstance): Promise<void> {
   app.get(
     "/system/git",
     {
-      schema: { description: "Git status: branch, last commit, last tag, changesets.", tags: ["system"] },
+      schema: {
+        description: "Git status: branch, last commit, last tag, changesets.",
+        tags: ["system"],
+      },
     },
     async () => app.repository.getGit(),
   );

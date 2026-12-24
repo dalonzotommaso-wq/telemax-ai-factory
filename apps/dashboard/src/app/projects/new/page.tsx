@@ -216,14 +216,17 @@ export default function NewProjectPage() {
                 ["AI Provider", state.aiProvider || "—"],
                 ["Description", state.description || "—"],
               ].map(([k, v]) => (
-                <div key={k} className="flex justify-between border-b border-border py-2 last:border-0">
+                <div
+                  key={k}
+                  className="flex justify-between border-b border-border py-2 last:border-0"
+                >
                   <dt className="text-muted-foreground">{k}</dt>
                   <dd className="max-w-xs text-right font-medium">{v}</dd>
                 </div>
               ))}
               <p className="pt-2 text-xs text-muted-foreground">
-                On confirm the project is saved to the database and a real workspace folder
-                (with project.json) is created on disk.
+                On confirm the project is saved to the database and a real workspace folder (with
+                project.json) is created on disk.
               </p>
             </dl>
           )}

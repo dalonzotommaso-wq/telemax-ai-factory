@@ -50,7 +50,10 @@ const updateBody = {
 /** Create the on-disk workspace and manifest for a project, then persist the log. */
 function materialise(app: FastifyInstance, project: Project): void {
   const ws = app.workspace.create(project);
-  app.log.info({ id: project.id, uuid: project.uuid, workspace: ws.path }, "project workspace created");
+  app.log.info(
+    { id: project.id, uuid: project.uuid, workspace: ws.path },
+    "project workspace created",
+  );
 }
 
 export async function projectRoutes(app: FastifyInstance): Promise<void> {

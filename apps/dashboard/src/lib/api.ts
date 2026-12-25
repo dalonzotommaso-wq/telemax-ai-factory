@@ -310,3 +310,18 @@ export function siteDownloadUrl(id: number): string {
 export function themeDownloadUrl(id: number): string {
   return `${API_URL}/projects/${id}/download/theme`;
 }
+
+// ---------------------------------------------------------------------------
+// Version client — API service name, version and Node runtime.
+// ---------------------------------------------------------------------------
+export interface VersionInfo {
+  name: string;
+  version: string;
+  node: string;
+}
+
+export async function fetchVersion(signal?: AbortSignal): Promise<VersionInfo> {
+  const res = await fetch(`${API_URL}/version`, { signal, cache: "no-store" });
+  if (!res.ok) throw new Error(`Version failed: ${res.status}`);
+  return (await res.json()) as VersionInfo;
+}
